@@ -1,0 +1,23 @@
+{% load static %}
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{% static 'mystyle.css' %}">
+    <title>Portal Biblioteca - Livros</title>
+</head>
+<body>
+    <div class="topnav">
+        <a href="/"> Principal </a> |
+        <a href="livros"> Livros </a>
+    </div>
+    <div class="mycard">
+        <h1> Livros </h1>
+        <ul>
+            {% for l in livros %}
+            <li> {{l.nome}} | {{l.autor}} | {{l.ano}}</li>
+            {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>
